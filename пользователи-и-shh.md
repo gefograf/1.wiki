@@ -1,6 +1,14 @@
+# HQ-BR-SRV
 `useradd sshuser -u 2026 -U` - создание пользователя
 
 `passwd sshuser` - задать пароль пользователю
+
+# HQ-BR-RTR
+`useradd net_admin`
+`passwd net_admin`
+
+<img width="515" height="53" alt="image" src="https://github.com/user-attachments/assets/42cd0e57-6267-4566-9634-6cfc5a43e569" />
+
 
 # 
 
