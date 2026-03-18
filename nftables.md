@@ -4,5 +4,7 @@ nano /etc/nftables.conf
 
 
 nano /etc/sysctl.conf
+
 ip forwarding=1
+
 sysctl -p
